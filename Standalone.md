@@ -42,14 +42,14 @@ OR
 ```
 #### Media content
 Currently the widget works with the following media providers : 
-    *   Youtube
-    * Vimeo
-    * Metacafe
-    * Dailymotion
-    * Twitvid
-    * Twitpic
-    * Instagram
-    * Google maps
+* Youtube
+* Vimeo
+* Metacafe
+* Dailymotion
+* Twitvid
+* Twitpic
+* Instagram
+* Google maps
 ```php
     echo FancyBox::widget([
         'type' => 'media',
