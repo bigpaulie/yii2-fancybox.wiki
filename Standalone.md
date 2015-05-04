@@ -16,7 +16,9 @@ This is the standalone (single element) FancyBox widget, to use this widget, don
     ]);
 ```
 ```html
-    <div style="display:none;"><p id="#myInline">This is my inline content !</p></div>
+    <div style="display:none;">
+        <p id="#myInline">This is my inline content !</p>
+    </div>
 ```
 #### Ajax
 ```php
