@@ -41,5 +41,30 @@ For more examples and configuration options please visit the dedicated wiki page
 #### FancyGallery Widget
 ```php
     echo FancyGallery([
-         
+         'tag' => 'div',
+         'template' => '<div>{item}</div>',
+         'items' => [
+            [
+                'href' => 'http://farm8.staticflickr.com/7308/15783866983_27160395b9_b.jpg',
+                'title' => 'Rodeo Dusk (_JonathanMitchellPhotography_)',
+                'src' => 'http://farm8.staticflickr.com/7308/15783866983_27160395b9_m.jpg',
+            ],
+            [
+                'href' => 'http://farm3.staticflickr.com/2880/10346743894_0cfda8ff7a_b.jpg',
+                'title' => 'Les papillons ont du chagrin (JMS\')',
+                'src' => 'http://farm3.staticflickr.com/2880/10346743894_0cfda8ff7a_m.jpg',
+            ],
+            [
+                'href' => 'http://farm4.staticflickr.com/3857/14395875498_c43e5c4415_b.jpg',
+                'title' => 'Chedder Gorge with goats looking (Si Photography)',
+                'src' => 'http://farm4.staticflickr.com/3857/14395875498_c43e5c4415_m.jpg',
+            ],
+        ],
+        'clientOptions' => [
+            'padding' => false,
+            'title' => [
+                'type' => 'inside',
+            ],
+        ],
     ]);
+```
