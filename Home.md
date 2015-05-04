@@ -68,3 +68,4 @@ For more examples and configuration options please visit the dedicated wiki page
         ],
     ]);
 ```
+For more examples and configuration options please visit the dedicated wiki page
