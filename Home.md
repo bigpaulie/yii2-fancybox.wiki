@@ -26,3 +26,20 @@ OR
 ```php
 use bigpaulie\fancybox\FancyGallery;
 ```
+
+#### FancyBox Widget
+```php
+   echo FancyBox::widget([
+        'type' => 'image',
+        'item' => [
+            'href' => 'url_to_thumbnail',
+            'src' => 'url_to_big_image',
+        ],
+    ]);
+```
+For more examples and configuration options please visit the dedicated wiki page
+#### FancyGallery Widget
+```php
+    echo FancyGallery([
+         
+    ]);
