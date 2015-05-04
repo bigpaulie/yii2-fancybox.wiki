@@ -64,3 +64,4 @@ Currently the widget works with the following media providers :
         ],
     ]);
 ```
+* test
