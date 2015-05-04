@@ -15,8 +15,8 @@ OR add to composer.json
 ```
 ### Example usage
 There are two types of Fancybox widgets provided in this package
-1. Standalone (single element) bigpaulie\fancybox\FancyBox
-2. Gallery (multiple elements) bigpaulie\fancybox\FancyGallery
+    1. Standalone (single element) bigpaulie\fancybox\FancyBox
+    2. Gallery (multiple elements) bigpaulie\fancybox\FancyGallery
 
 Remember to require one of the above classes.
 ```php
