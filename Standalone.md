@@ -42,7 +42,7 @@ OR
 ```
 #### Media content
 Currently the widget works with the following media providers : 
-    * Youtube
+    *   Youtube
     * Vimeo
     * Metacafe
     * Dailymotion
